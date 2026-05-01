@@ -1,0 +1,92 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data Science / ML ─────────────────────────────────────────────────────────
+# Données brutes volumineuses (HuggingFace cache, modèles, embeddings)
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.onnx
+models/
+checkpoints/
+embeddings/
+cache/
+.cache/
+huggingface_cache/
+
+# Données CSV/Parquet volumineuses (> 100 MB)
+# Les fichiers de veille quotidiens sont commités intentionnellement
+# Exclure uniquement les raw dumps
+data/raw/
+data/external/
+*.parquet
+*.feather
+
+# ── Environnements & secrets ───────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+secrets.yaml
+secrets.yml
+config/local.yaml
+
+# Clés API, tokens
+*.pem
+*.key
+*.crt
+
+# ── Outils ────────────────────────────────────────────────────────────────────
+# MLflow / W&B
+mlruns/
+wandb/
+artifacts/
+
+# DVC
+.dvc/
+*.dvc
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── R (si utilisé pour l'analyse exploratoire) ────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+
+# ── Logs & outputs temporaires ────────────────────────────────────────────────
+logs/
+*.log
+outputs/
+tmp/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+desktop.ini
+.DS_Store
